@@ -142,7 +142,6 @@ DB_USER=your_username
 DB_PASSWORD=your_password
 ```
 
-> Do not upload your actual `.env` file to GitHub.
 
 ### 4. Start the Application
 
